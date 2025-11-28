@@ -1,0 +1,14 @@
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\bin\Debug\net8.0\EAD 28-11 CLASSES.exe
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\bin\Debug\net8.0\EAD 28-11 CLASSES.deps.json
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\bin\Debug\net8.0\EAD 28-11 CLASSES.runtimeconfig.json
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\bin\Debug\net8.0\EAD 28-11 CLASSES.dll
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\bin\Debug\net8.0\EAD 28-11 CLASSES.pdb
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\obj\Debug\net8.0\EAD 28-11 CLASSES.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\obj\Debug\net8.0\EAD 28-11 CLASSES.AssemblyInfoInputs.cache
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\obj\Debug\net8.0\EAD 28-11 CLASSES.AssemblyInfo.cs
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\obj\Debug\net8.0\EAD 28-11 CLASSES.csproj.CoreCompileInputs.cache
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\obj\Debug\net8.0\EAD 28-11 CLASSES.dll
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\obj\Debug\net8.0\refint\EAD 28-11 CLASSES.dll
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\obj\Debug\net8.0\EAD 28-11 CLASSES.pdb
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\obj\Debug\net8.0\EAD 28-11 CLASSES.genruntimeconfig.cache
+C:\Users\486952624\Documents\EAD 28-11 CLASSES\obj\Debug\net8.0\ref\EAD 28-11 CLASSES.dll
